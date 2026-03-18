@@ -2,7 +2,7 @@
 
 A free, accurate salary calculator for Kenyan working professionals. Enter your gross salary and instantly see your real take-home after all statutory deductions — PAYE, NHIF, NSSF, and Housing Levy — plus your truly spendable income after fixed expenses.
 
-**Live demo →** *(add Vercel link here)*
+**Live demo →** *(https://salarycheck-seven.vercel.app/)*
 
 ---
 
