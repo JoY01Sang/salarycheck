@@ -1,0 +1,182 @@
+.page { min-height: 100vh; background: var(--bg); display: flex; flex-direction: column; }
+
+.header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 40px;
+  background: var(--bg-card);
+  border-bottom: 0.5px solid var(--border);
+}
+
+.logo { display: flex; align-items: center; gap: 10px; }
+.logoMark { width: 30px; height: 30px; border-radius: 7px; background: var(--bg-dark); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; }
+.logoText { font-size: 16px; font-weight: 600; color: var(--text-primary); letter-spacing: -0.01em; }
+
+.resetBtn { font-size: 13px; font-weight: 500; color: var(--text-secondary); padding: 8px 14px; border-radius: var(--radius-sm); border: 0.5px solid var(--border-md); transition: background 0.15s, color 0.15s; }
+.resetBtn:hover { background: var(--bg-surface); color: var(--text-primary); }
+
+.heroResult {
+  background: var(--bg-dark);
+  padding: 48px 40px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.heroLeft { flex: 1; min-width: 280px; }
+
+.heroLabel { font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.35); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px; }
+
+.heroAmount { font-size: clamp(40px, 6vw, 64px); font-weight: 700; color: #fff; letter-spacing: -0.03em; line-height: 1; margin-bottom: 8px; font-family: var(--font-mono); }
+
+.heroSub { font-size: 13px; color: rgba(255,255,255,0.35); margin-bottom: 20px; }
+
+.grossRow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.grossLabel { font-size: 12px; color: rgba(255,255,255,0.3); }
+.grossAmt { font-size: 13px; color: rgba(255,255,255,0.5); font-family: var(--font-mono); }
+.grossArrow { color: rgba(255,255,255,0.2); }
+.grossNet { font-size: 13px; color: #A8FF78; font-weight: 600; font-family: var(--font-mono); }
+.grossDiff { font-size: 12px; color: rgba(255,77,77,0.7); font-family: var(--font-mono); }
+
+.heroRight { flex-shrink: 0; }
+
+.runwayCard {
+  border: 0.5px solid;
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  min-width: 200px;
+  display: flex; flex-direction: column; gap: 4px;
+}
+
+.runwayTitle { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; }
+.runwayPct { font-size: 48px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; font-family: var(--font-mono); }
+.runwayMsg { font-size: 13px; font-weight: 500; margin-top: 4px; }
+.runwayDesc { font-size: 11px; color: var(--text-secondary); margin-top: 2px; line-height: 1.4; }
+
+.tabs {
+  display: flex; gap: 2px;
+  padding: 16px 40px 0;
+  border-bottom: 0.5px solid var(--border);
+  background: var(--bg-card);
+}
+
+.tab { padding: 10px 20px; font-size: 13px; font-weight: 500; color: var(--text-secondary); border-radius: var(--radius-sm) var(--radius-sm) 0 0; transition: color 0.15s, background 0.15s; }
+.tab:hover { color: var(--text-primary); background: var(--bg-surface); }
+.tabActive { color: var(--text-primary); background: var(--bg); border: 0.5px solid var(--border); border-bottom: none; }
+
+.content { padding: 32px 40px 60px; flex: 1; }
+
+.overviewGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+
+.statCard {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  display: flex; flex-direction: column; gap: 4px;
+  animation: fadeUp 0.4s ease both;
+}
+
+.statLabel { font-size: 11px; font-weight: 500; color: var(--text-hint); text-transform: uppercase; letter-spacing: 0.07em; }
+.statValue { font-size: 22px; font-weight: 600; color: var(--text-primary); letter-spacing: -0.02em; font-family: var(--font-mono); margin-top: 4px; }
+.statSub { font-size: 11px; color: var(--text-hint); }
+
+.summaryCard {
+  grid-column: 1 / 3;
+  background: var(--bg-card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  animation: fadeUp 0.4s ease both;
+  animation-delay: 0.25s;
+}
+
+.periodCard {
+  grid-column: 3 / 5;
+  background: var(--bg-card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  animation: fadeUp 0.4s ease both;
+  animation-delay: 0.3s;
+}
+
+.summaryTitle { font-size: 12px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 16px; }
+
+.summaryBars { display: flex; flex-direction: column; gap: 10px; }
+
+.barRow { display: flex; flex-direction: column; gap: 3px; }
+
+.barMeta { display: flex; align-items: center; justify-content: space-between; }
+.barLabel { font-size: 12px; font-weight: 500; color: var(--text-secondary); }
+.barAmt { font-size: 12px; font-weight: 500; color: var(--text-primary); font-family: var(--font-mono); }
+.barSub { font-size: 11px; color: var(--text-hint); }
+
+.barTrack { width: 100%; height: 6px; background: var(--bg-surface); border-radius: 99px; overflow: hidden; }
+.barFill { height: 100%; border-radius: 99px; transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+.barPct { font-size: 10px; color: var(--text-hint); font-family: var(--font-mono); text-align: right; }
+
+.periodGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.periodItem { display: flex; flex-direction: column; gap: 4px; background: var(--bg-surface); border-radius: var(--radius-sm); padding: 14px; }
+.periodLabel { font-size: 11px; color: var(--text-hint); text-transform: uppercase; letter-spacing: 0.06em; }
+.periodAmt { font-size: 16px; font-weight: 600; color: var(--text-primary); font-family: var(--font-mono); letter-spacing: -0.01em; }
+
+.deductionsList { display: flex; flex-direction: column; gap: 0; max-width: 600px; }
+
+.deductionHeader { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; border-bottom: 0.5px solid var(--border); margin-bottom: 4px; font-size: 13px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.07em; }
+.deductionTotal { color: var(--red); font-family: var(--font-mono); }
+
+.deductionRow {
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px 0;
+  border-bottom: 0.5px solid var(--border);
+  animation: fadeUp 0.4s ease both;
+}
+
+.deductionDot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.deductionInfo { flex: 1; }
+.deductionName { font-size: 14px; font-weight: 500; color: var(--text-primary); display: block; }
+.deductionSub { font-size: 12px; color: var(--text-hint); }
+.deductionRight { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.deductionAmt { font-size: 15px; font-weight: 600; color: var(--text-primary); font-family: var(--font-mono); }
+.deductionPct { font-size: 11px; color: var(--text-hint); font-family: var(--font-mono); }
+
+.deductionNote { margin-top: 20px; padding: 16px; background: var(--blue-light); border-radius: var(--radius-md); font-size: 13px; color: var(--text-secondary); line-height: 1.6; border: 0.5px solid rgba(26,86,219,0.15); }
+
+.breakdownWrap { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 800px; }
+
+.payslip { background: var(--bg-card); border: 0.5px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+
+.payslipHeader { display: flex; align-items: center; justify-content: space-between; padding: 18px 22px; background: var(--bg-dark); }
+.payslipTitle { font-size: 13px; font-weight: 600; color: #fff; text-transform: uppercase; letter-spacing: 0.06em; }
+.payslipBadge { font-size: 11px; color: rgba(255,255,255,0.4); background: rgba(255,255,255,0.08); padding: 3px 10px; border-radius: 99px; }
+
+.payslipRow { display: flex; align-items: center; justify-content: space-between; padding: 12px 22px; font-size: 14px; border-bottom: 0.5px solid var(--border); color: var(--text-primary); }
+.deductRow { color: var(--text-secondary); }
+.deductRow span:last-child { color: var(--red); font-family: var(--font-mono); font-size: 13px; }
+
+.payslipDivider { padding: 8px 22px; font-size: 10px; font-weight: 600; color: var(--text-hint); text-transform: uppercase; letter-spacing: 0.1em; background: var(--bg-surface); }
+
+.payslipTotal { display: flex; align-items: center; justify-content: space-between; padding: 16px 22px; font-size: 16px; font-weight: 700; background: var(--bg-surface); border-top: 0.5px solid var(--border); border: 0.5px solid transparent; }
+.payslipTotal span:last-child { font-family: var(--font-mono); }
+
+.insightBox { background: var(--bg-card); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+.insightTitle { font-size: 14px; font-weight: 600; color: var(--text-primary); margin-bottom: 4px; }
+.insightBox p { font-size: 14px; color: var(--text-secondary); line-height: 1.6; }
+.insightBox strong { color: var(--text-primary); }
+
+.footer { display: flex; align-items: center; justify-content: space-between; padding: 20px 40px; border-top: 0.5px solid var(--border); margin-top: auto; font-size: 12px; color: var(--text-hint); }
+
+@media (max-width: 768px) {
+  .header, .heroResult, .tabs, .content, .footer { padding-left: 20px; padding-right: 20px; }
+  .heroResult { flex-direction: column; }
+  .overviewGrid { grid-template-columns: 1fr 1fr; }
+  .summaryCard, .periodCard { grid-column: 1 / 3; }
+  .breakdownWrap { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .overviewGrid { grid-template-columns: 1fr; }
+  .summaryCard, .periodCard { grid-column: 1; }
+}
